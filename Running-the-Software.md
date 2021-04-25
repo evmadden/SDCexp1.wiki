@@ -1,5 +1,3 @@
-# Running the Software
-
 Follow these instructions to run the software locally.
 
 - clone the repository to your local workstation
