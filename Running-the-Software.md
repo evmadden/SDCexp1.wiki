@@ -1,4 +1,4 @@
-Follow these instructions to run the software locally.
+Follow these instructions to run the web application locally.
 
 - clone the repository to your local workstation
 - install [.NET Core 3.1 SDK](https://dotnet.microsoft.com/download/dotnet-core/3.1)
