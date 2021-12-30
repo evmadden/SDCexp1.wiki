@@ -1,9 +1,11 @@
 # Welcome
 
 This repository contains three distinct pieces of .NET software:
-- an ASP.NET Core web application (SDCode.Web)
-- a .NET Core console application for generating verbal stimuli images (SDCode.VerbalStimuli)
-- a .NET Core console application for converting stimuli images (congruency, animacy, verbal, etc) to base64 data (SDCode.Base64)
+| Name  | Description |
+| ------------- | ------------- |
+| SDCode.Web  | an ASP.NET Core web application  |
+| SDCode.VerbalStimuli  | a .NET Core console application for generating verbal stimuli images |
+| SDCode.Base64  | a .NET Core console application for converting stimuli images and audio to base64 data |
 
 This wiki provides some documentation for using these applications:
 - If you want to run the web application:
