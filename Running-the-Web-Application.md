@@ -51,4 +51,4 @@ To delete any record from the system, browse to `/Admin` and provide the passwor
 To export all records from the system as CSV files, browse to `/Export` and provide the password defined above.
 
 ## Creating an Azure Instance
-For help running the software in Azure, see [Creating an Azure Instance](https://github.com/evmadden/SDCexp1/wiki/Creating-an-Azure-Instance).
+For help running the web application in Azure, see [Creating an Azure Instance](https://github.com/evmadden/SDCexp1/wiki/Creating-an-Azure-Instance).
