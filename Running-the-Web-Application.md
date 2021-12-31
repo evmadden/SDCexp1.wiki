@@ -1,4 +1,4 @@
-Follow these instructions to run the web application locally.
+Follow these instructions to run the web application locally (and there's [a section at the bottom about running it in Azure](https://github.com/evmadden/SDCexp1/wiki/Running-the-Web-Application#creating-an-azure-instance)).
 
 - clone the repository to your local workstation
 - install [.NET Core 3.1 SDK](https://dotnet.microsoft.com/download/dotnet-core/3.1)
